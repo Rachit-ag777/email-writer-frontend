@@ -25,7 +25,7 @@ const handleSubmit=async()=>{
 setLoading(true);
 setError('');
 try {
-  const response=await axios.post("http://localhost:8080/api/email/generate",
+  const response=await axios.post("https://email-writer-sb-production-2d27.up.railway.app/api/email/generate",
     {
       emailContent,
       tone
